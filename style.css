@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #d6d1ef;
+}
+
+.container {
+    width: 350px;
+    padding: 18px;
+    background: #6aafdd;
+    border-radius: 24px;
+    box-shadow: 0px 3px 20px 0px rgb(31 0 122);
+}
+
+.up {
+    height: 100px;
+    padding: 14px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    background: #0f172a;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.expression {
+    width: 100%;
+    min-height: 22px;
+    text-align: right;
+    font-size: 17px;
+    color: #11ed06;
+    overflow-wrap: anywhere;
+}
+
+.answer {
+    width: 100%;
+    text-align: right;
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffc200;
+    overflow-wrap: anywhere;
+}
+
+.down {
+    display: grid;
+    grid-template-columns: 1fr 50px;
+    gap: 10px;
+}
+
+.down-left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.down-left>div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+}
+
+.down-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.down button {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #334155;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease,
+        transform 0.15s ease;
+}
+
+.down-left button {
+    width: 100%;
+}
+
+.down button:hover {
+    background: #64748b;
+}
+
+.down button:active {
+    transform: scale(0.92);
+}
+
+.down-left>div:first-child button,
+.down-right button {
+    background: #ff3316e8;
+}
+
+.down-left>div:first-child button:hover,
+.down-right button:hover {
+    background: #2563eb;
+}
+
+.down-right .eql-btn {
+    background: #35f916;
+    color: #111;
+    font-size: 30px;
+    flex-basis: 45%;
+    border-radius: 49%;
+}
+
+.down-right .eql-btn:hover {
+    background: #16a34a;
+}
+
+@media (max-width: 360px) {
+    .container {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .down {
+        grid-template-columns: 1fr 44px;
+        gap: 8px;
+    }
+
+    .down-left>div {
+        gap: 5px;
+    }
+
+    .down-left,
+    .down-right {
+        gap: 7px;
+    }
+
+    .down button {
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
+    }
+
+    .down-left button {
+        width: 100%;
+    }
+}

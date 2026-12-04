@@ -1,2 +1,2 @@
 # javascript-calculator
-A responsive calculator built using HTML, CSS, and JavaScript that performs basic arithmetic operations with a simple and user-friendly interface.
+A responsive scientific calculator built using HTML, CSS and JavaScript with scientific operations, keyboard support and interactive UI.
